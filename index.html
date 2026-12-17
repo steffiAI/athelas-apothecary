@@ -273,7 +273,7 @@ footer a:hover { color: var(--gold-soft); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal { opacity: 1; transform: none; }
+  .reveal, .checks li { opacity: 1; transform: none; }
 }
 </style>
 </head>
@@ -511,8 +511,9 @@ footer a:hover { color: var(--gold-soft); }
   <div class="wrap reveal">
     <div class="kicker">Get involved</div>
     <h2>Screening every week? We'd like to hear from you.</h2>
-    <p class="sub">We're looking for labs, partners and early pilots. Contact details follow soon.</p>
+    <p class="sub">We're looking for labs, partners and early pilots. Write to us:</p>
     <div class="cta">
+      <a class="btn primary mail" data-a="483etalp" data-b="ue.opasalehta">plate384 [at] athelasapo [dot] eu</a>
       <a class="btn" href="https://github.com/LamaSu/Hardwarehack" target="_blank" rel="noopener">See the prototype on GitHub</a>
     </div>
   </div>
@@ -855,6 +856,15 @@ footer a:hover { color: var(--gold-soft); }
   night.onclick = dismissWizard;
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") dismissWizard(); });
 })();
+</script>
+<script>
+// The address is assembled in the browser so that bots do not find it in the page source.
+document.querySelectorAll(".mail").forEach((link) => {
+  const flip = (text) => [...text].reverse().join("");
+  const address = flip(link.dataset.a) + "@" + flip(link.dataset.b);
+  link.href = "mailto:" + address;
+  if (!link.dataset.keep) link.textContent = address;
+});
 </script>
 </body>
 </html>

@@ -68,7 +68,7 @@ footer a { color: var(--ink-soft); text-decoration: none; }
   </address>
 
   <h2>Kontakt</h2>
-  <p>E-Mail: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#97;&#116;&#104;&#101;&#108;&#97;&#115;&#46;&#105;&#109;&#112;&#55;&#107;&#64;&#103;&#109;&#120;&#46;&#100;&#101;">&#97;&#116;&#104;&#101;&#108;&#97;&#115;&#46;&#105;&#109;&#112;&#55;&#107;&#64;&#103;&#109;&#120;&#46;&#100;&#101;</a></p>
+  <p>E-Mail: <a class="mail" data-a="483etalp" data-b="ue.opasalehta">plate384 [at] athelasapo [dot] eu</a></p>
 
   <p class="note">Athelas Apothecary ist ein Projekt in Vorbereitung und noch kein eingetragenes Unternehmen.</p>
 
@@ -85,7 +85,7 @@ footer a { color: var(--ink-soft); text-decoration: none; }
   <p>Diese Website setzt keine Cookies, nutzt keine Analyse- oder Tracking-Dienste und lädt keine Inhalte von Drittanbietern nach.</p>
 
   <h2>Kontakt per E-Mail</h2>
-  <p>Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Angaben nur, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Ich lösche sie, sobald sie dafür nicht mehr nötig sind und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+  <p>Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Angaben nur, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Ich lösche sie, sobald sie dafür nicht mehr nötig sind und keine gesetzlichen Aufbewahrungspflichten bestehen. Die Adresse wird bei der INWX GmbH betrieben; eingehende E-Mails werden an mein Postfach bei der Proton AG, Route de la Galaise 32, 1228 Plan-les-Ouates, Schweiz, weitergeleitet. Für die Schweiz besteht ein Angemessenheitsbeschluss der Europäischen Kommission.</p>
 
   <h2>Postdienstleister</h2>
   <p>Post an die im Impressum genannte Anschrift nimmt die Postflex GmbH, Emsdettener Straße 10, 48268 Greven, für mich entgegen, öffnet und scannt sie. Postflex handelt dabei als Auftragsverarbeiter nach Art. 28 DSGVO.</p>
@@ -93,7 +93,7 @@ footer a { color: var(--ink-soft); text-decoration: none; }
   <h2>Ihre Rechte</h2>
   <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Wenden Sie sich dazu an die oben genannte E-Mail-Adresse. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA).</p>
 
-  <p class="note">Stand: November 2026</p>
+  <p class="note">Stand: Dezember 2026</p>
 </section>
 
 <!-- ================= ENGLISH ================= -->
@@ -110,7 +110,7 @@ footer a { color: var(--ink-soft); text-decoration: none; }
   </address>
 
   <h2>Contact</h2>
-  <p>Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#97;&#116;&#104;&#101;&#108;&#97;&#115;&#46;&#105;&#109;&#112;&#55;&#107;&#64;&#103;&#109;&#120;&#46;&#100;&#101;">&#97;&#116;&#104;&#101;&#108;&#97;&#115;&#46;&#105;&#109;&#112;&#55;&#107;&#64;&#103;&#109;&#120;&#46;&#100;&#101;</a></p>
+  <p>Email: <a class="mail" data-a="483etalp" data-b="ue.opasalehta">plate384 [at] athelasapo [dot] eu</a></p>
 
   <p class="note">Athelas Apothecary is a project in preparation and not yet a registered company.</p>
 
@@ -127,7 +127,7 @@ footer a { color: var(--ink-soft); text-decoration: none; }
   <p>This website sets no cookies, uses no analytics or tracking services and loads no third-party content.</p>
 
   <h2>Contact by email</h2>
-  <p>If you email me, I process your information only to answer your request (Art. 6(1)(b) or (f) GDPR) and delete it once it is no longer needed and no legal retention period applies.</p>
+  <p>If you email me, I process your information only to answer your request (Art. 6(1)(b) or (f) GDPR) and delete it once it is no longer needed and no legal retention period applies. The address is run by INWX GmbH; incoming emails are forwarded to my mailbox at Proton AG, Route de la Galaise 32, 1228 Plan-les-Ouates, Switzerland. The European Commission has issued an adequacy decision for Switzerland.</p>
 
   <h2>Mail service</h2>
   <p>Mail sent to the address in the legal notice is received, opened and scanned on my behalf by Postflex GmbH, Emsdettener Straße 10, 48268 Greven, Germany, acting as a processor under Art. 28 GDPR.</p>
@@ -135,7 +135,7 @@ footer a { color: var(--ink-soft); text-decoration: none; }
   <h2>Your rights</h2>
   <p>You have the right to access, rectification, erasure, restriction of processing, data portability and to object to processing based on Art. 6(1)(f) GDPR. To exercise these rights, use the email address above. You may also lodge a complaint with a data protection supervisory authority, for example the Bavarian Data Protection Authority (BayLDA).</p>
 
-  <p class="note">The German version is legally binding. Last updated: November 2026</p>
+  <p class="note">The German version is legally binding. Last updated: December 2026</p>
 </section>
 
 </div>
@@ -144,5 +144,14 @@ footer a { color: var(--ink-soft); text-decoration: none; }
 <footer>
   <div class="wrap"><a href="./">← Back to Athelas Apothecary</a></div>
 </footer>
+<script>
+// The address is assembled in the browser so that bots do not find it in the page source.
+document.querySelectorAll(".mail").forEach((link) => {
+  const flip = (text) => [...text].reverse().join("");
+  const address = flip(link.dataset.a) + "@" + flip(link.dataset.b);
+  link.href = "mailto:" + address;
+  if (!link.dataset.keep) link.textContent = address;
+});
+</script>
 </body>
 </html>
